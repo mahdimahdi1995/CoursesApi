@@ -1,0 +1,48 @@
+# Normalize line endings: let Git decide on checkout, store LF in the repo.
+# This silences the "LF will be replaced by CRLF" warnings.
+* text=auto
+
+# ---------------------------------------------------------------------------
+# Explicit text files (stored as LF in repo)
+# ---------------------------------------------------------------------------
+*.cs        text diff=csharp
+*.csproj    text
+*.slnx      text
+*.sln       text eol=crlf
+*.json      text
+*.config    text
+*.md        text
+*.txt       text
+*.yml       text
+*.yaml      text
+
+# Web / Angular
+*.ts        text
+*.js        text
+*.html      text
+*.css       text
+*.scss      text
+
+# Scripts: keep platform-appropriate endings
+*.sh        text eol=lf
+*.ps1       text eol=crlf
+*.cmd       text eol=crlf
+*.bat       text eol=crlf
+
+# ---------------------------------------------------------------------------
+# Binary files (never touch line endings, no diff)
+# ---------------------------------------------------------------------------
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.ico       binary
+*.woff      binary
+*.woff2     binary
+*.ttf       binary
+*.eot       binary
+*.pdf       binary
+*.db        binary
+*.sqlite    binary
+*.dll       binary
+*.exe       binary
